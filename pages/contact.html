@@ -1,0 +1,200 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Get in touch with DriveNest rent a car. Send a message, find phone numbers, office hours, and locate airport or downtown branches.">
+    <title>DriveNest Support | Contact Us & Branch Finder</title>
+    
+    <!-- Stylesheets -->
+    <link rel="stylesheet" href="../style.css">
+    
+    <!-- Icons & Fonts -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body id="contact-page">
+
+    <!-- Preloader -->
+    <div id="preloader">
+        <div class="spinner"></div>
+    </div>
+
+    <!-- Sticky Navigation Bar -->
+    <nav class="navbar">
+        <div class="container nav-container">
+            <a href="../index.html" class="logo">
+                <i class="fa-solid fa-car-rear"></i>
+                <div class="logo-text">Drive<span>Nest</span></div>
+            </a>
+            
+            <div class="nav-menu">
+                <a href="../index.html" class="nav-link">Home</a>
+                <a href="cars.html" class="nav-link">Cars</a>
+                <a href="offers.html" class="nav-link">Offers</a>
+                <a href="about.html" class="nav-link">About</a>
+                <a href="faq.html" class="nav-link">FAQ</a>
+                <a href="contact.html" class="nav-link active">Contact</a>
+            </div>
+            
+            <div class="nav-actions">
+                <button class="theme-toggle" id="theme-toggle-btn" aria-label="Toggle Dark/Light Mode">
+                    <i class="fa-solid fa-moon"></i>
+                    <i class="fa-solid fa-sun"></i>
+                </button>
+                <a href="cars.html" class="btn btn-primary btn-sm">Rent Now</a>
+                <button class="hamburger" aria-label="Open Navigation Menu">
+                    <i class="fa-solid fa-bars"></i>
+                </button>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Page Content -->
+    <main class="container section-padding" style="padding-top: 130px; padding-bottom: 6rem;">
+        <div class="section-header animate-on-scroll animate-slide-up">
+            <h2>Get In Touch</h2>
+            <p>Have questions about bookings, long-term rentals, or billing queries? Message our customer support team below.</p>
+        </div>
+
+        <div class="grid grid-2" style="gap: 4rem;">
+            
+            <!-- Contact Form -->
+            <section class="glass-panel animate-on-scroll animate-fade-in" style="padding: 2.5rem;">
+                <h3>Send Us A Message</h3>
+                <form id="contact-form" style="display:flex; flex-direction:column; gap:1.25rem; margin-top:1.5rem;">
+                    <div class="form-group">
+                        <label for="contact-name">Full Name *</label>
+                        <input type="text" id="contact-name" class="form-control" placeholder="e.g. John Doe" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="contact-email">Email Address *</label>
+                        <input type="email" id="contact-email" class="form-control" placeholder="e.g. john@example.com" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="contact-subject">Subject *</label>
+                        <input type="text" id="contact-subject" class="form-control" placeholder="e.g. Long-term corporate rental" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="contact-msg">Message *</label>
+                        <textarea id="contact-msg" class="form-control" rows="5" placeholder="Write your query here..." required></textarea>
+                    </div>
+                    <button type="submit" class="btn btn-primary" style="margin-top:0.5rem;"><i class="fa-solid fa-paper-plane"></i> Send Message</button>
+                </form>
+            </section>
+            
+            <!-- Branch locations & coordinates -->
+            <section style="display:flex; flex-direction:column; gap:2.5rem;" class="animate-on-scroll animate-fade-in">
+                
+                <div>
+                    <h3>Corporate Contact Details</h3>
+                    <div style="display:flex; flex-direction:column; gap:1rem; margin-top:1.5rem; color:var(--text-secondary);">
+                        <p><i class="fa-solid fa-building" style="color:var(--accent-primary); width:25px;"></i> DriveNest Corporate, 742 Premium Boulevard, Metropolis</p>
+                        <p><i class="fa-solid fa-phone" style="color:var(--accent-primary); width:25px;"></i> +1 (555) 234-5678</p>
+                        <p><i class="fa-solid fa-envelope" style="color:var(--accent-primary); width:25px;"></i> support@drivenest.com</p>
+                        <p><i class="fa-solid fa-clock" style="color:var(--accent-primary); width:25px;"></i> Support Desk: Mon - Sun: 07:00 AM - 11:00 PM</p>
+                    </div>
+                </div>
+
+                <div>
+                    <h3>Find Our Branches</h3>
+                    <div class="branches-list" style="margin-top:1.5rem;">
+                        <div class="branch-card glass-panel active">
+                            <h4>Downtown Headquarters</h4>
+                            <p><i class="fa-solid fa-location-dot"></i> 742 Premium Boulevard, Suite 100, Metropolis</p>
+                            <p><i class="fa-solid fa-phone"></i> +1 (555) 234-5678</p>
+                        </div>
+                        <div class="branch-card glass-panel">
+                            <h4>Metropolis International Airport</h4>
+                            <p><i class="fa-solid fa-location-dot"></i> Terminal 1 Arrivals Hall, Zone B</p>
+                            <p><i class="fa-solid fa-phone"></i> +1 (555) 234-5679</p>
+                        </div>
+                        <div class="branch-card glass-panel">
+                            <h4>Financial District Hub</h4>
+                            <p><i class="fa-solid fa-location-dot"></i> 89 Corporate Plaza Road, Metropolis</p>
+                            <p><i class="fa-solid fa-phone"></i> +1 (555) 234-5680</p>
+                        </div>
+                    </div>
+                </div>
+
+            </section>
+            
+        </div>
+
+        <!-- Google Maps container -->
+        <section class="animate-on-scroll animate-zoom-in" style="margin-top: 5rem;">
+            <div class="branch-map">
+                <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d193595.2528082184!2d-74.11976397305963!3d40.69767006346618!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x89c24fa5d33f083b%3A0xc80b8f06e177fe62!2sNew%20York%2C%20NY%2C%20USA!5e0!3m2!1sen!2sin!4v1689260759325!5m2!1sen!2sin" allowfullscreen="" loading="lazy"></iframe>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer Section -->
+    <footer class="footer">
+        <div class="container footer-grid">
+            <div class="footer-col">
+                <a href="../index.html" class="logo" style="margin-bottom: 1.5rem;">
+                    <i class="fa-solid fa-car-rear"></i>
+                    <div class="logo-text">Drive<span>Nest</span></div>
+                </a>
+                <p>DriveNest is a premium global car rental provider offering flexible luxury fleets, digital support, and custom holiday deals.</p>
+                <div class="footer-socials">
+                    <a href="#" class="social-icon" aria-label="Facebook"><i class="fa-brands fa-facebook-f"></i></a>
+                    <a href="#" class="social-icon" aria-label="Twitter"><i class="fa-brands fa-twitter"></i></a>
+                    <a href="#" class="social-icon" aria-label="Instagram"><i class="fa-brands fa-instagram"></i></a>
+                    <a href="#" class="social-icon" aria-label="LinkedIn"><i class="fa-brands fa-linkedin-in"></i></a>
+                </div>
+            </div>
+            
+            <div class="footer-col">
+                <h4>Quick Links</h4>
+                <ul class="footer-links">
+                    <li><a href="../index.html">Home</a></li>
+                    <li><a href="cars.html">Browse Cars</a></li>
+                    <li><a href="offers.html">Special Offers</a></li>
+                    <li><a href="about.html">About Company</a></li>
+                    <li><a href="faq.html">Help & FAQ</a></li>
+                    <li><a href="contact.html">Contact Us</a></li>
+                </ul>
+            </div>
+            
+            <div class="footer-col">
+                <h4>Popular Cars</h4>
+                <ul class="footer-links">
+                    <li><a href="cars.html">Porsche 911 Carrera</a></li>
+                    <li><a href="cars.html">Mercedes-Benz S-Class</a></li>
+                    <li><a href="cars.html">Tesla Model Y</a></li>
+                    <li><a href="cars.html">Range Rover Sport</a></li>
+                    <li><a href="cars.html">Volkswagen Golf R</a></li>
+                </ul>
+            </div>
+            
+            <div class="footer-col">
+                <h4>Subscribe Newsletter</h4>
+                <p>Get exclusive weekend discounts and special holiday coupon alerts direct to your inbox.</p>
+                <div class="footer-newsletter">
+                    <form onsubmit="event.preventDefault(); showToast('Newsletter subscription successful!', 'success'); this.reset();">
+                        <input type="email" class="form-control" placeholder="Your Email" required>
+                        <button type="submit" class="btn btn-primary" aria-label="Subscribe"><i class="fa-solid fa-paper-plane"></i></button>
+                    </form>
+                </div>
+            </div>
+        </div>
+        
+        <div class="container footer-bottom">
+            <p>&copy; 2026 DriveNest Rent-A-Car. All Rights Reserved. Designed for premium journeys.</p>
+            <div style="display:flex; gap:1.5rem;">
+                <a href="#">Privacy Policy</a>
+                <a href="#">Terms of Service</a>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Back To Top Button -->
+    <button class="back-to-top" id="back-to-top-btn" aria-label="Scroll Back To Top">
+        <i class="fa-solid fa-arrow-up"></i>
+    </button>
+
+    <!-- JavaScripts -->
+    <script src="../script.js"></script>
+</body>
+</html>

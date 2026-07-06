@@ -1,0 +1,255 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Browse DriveNest fleets. Filter by SUVs, Luxury Sedans, Sports Cars, Hatchbacks, and electric vehicles. Instant side-by-side specs comparison.">
+    <title>DriveNest Fleet | Search & Filter Rental Cars</title>
+    
+    <!-- Stylesheets -->
+    <link rel="stylesheet" href="../style.css">
+    
+    <!-- Icons & Fonts -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body id="cars-page">
+
+    <!-- Preloader -->
+    <div id="preloader">
+        <div class="spinner"></div>
+    </div>
+
+    <!-- Sticky Navigation Bar -->
+    <nav class="navbar">
+        <div class="container nav-container">
+            <a href="../index.html" class="logo">
+                <i class="fa-solid fa-car-rear"></i>
+                <div class="logo-text">Drive<span>Nest</span></div>
+            </a>
+            
+            <div class="nav-menu">
+                <a href="../index.html" class="nav-link">Home</a>
+                <a href="cars.html" class="nav-link active">Cars</a>
+                <a href="offers.html" class="nav-link">Offers</a>
+                <a href="about.html" class="nav-link">About</a>
+                <a href="faq.html" class="nav-link">FAQ</a>
+                <a href="contact.html" class="nav-link">Contact</a>
+            </div>
+            
+            <div class="nav-actions">
+                <button class="theme-toggle" id="theme-toggle-btn" aria-label="Toggle Dark/Light Mode">
+                    <i class="fa-solid fa-moon"></i>
+                    <i class="fa-solid fa-sun"></i>
+                </button>
+                <a href="booking.html" class="btn btn-primary btn-sm">Rent Now</a>
+                <button class="hamburger" aria-label="Open Navigation Menu">
+                    <i class="fa-solid fa-bars"></i>
+                </button>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Page Header Hero -->
+    <section class="section-padding" style="padding-top: 130px; padding-bottom: 2rem; background: radial-gradient(circle at top right, rgba(14, 165, 233, 0.1), transparent 50%);">
+        <div class="container text-center animate-on-scroll animate-slide-up">
+            <h1 style="font-size: 2.75rem; margin-bottom: 0.5rem;">Our Rental Fleet</h1>
+            <p style="color: var(--text-secondary); max-width: 600px; margin: 0 auto;">Select from premium sports models, family SUVs, or luxury electric sedans. Use filters to find your ideal driving companion.</p>
+        </div>
+    </section>
+
+    <!-- Main Content Layout -->
+    <main class="container" style="padding-bottom: 6rem;">
+        <div class="cars-page-layout">
+            
+            <!-- Filters Sidebar -->
+            <aside class="cars-sidebar-filter glass-panel animate-on-scroll animate-fade-in">
+                <div class="sidebar-filter-section">
+                    <h4>Search Fleet</h4>
+                    <div style="position:relative;">
+                        <input type="text" id="search-input" class="form-control" placeholder="Search by name, brand..." style="padding-right: 2.5rem;">
+                        <i class="fa-solid fa-magnifying-glass" style="position:absolute; right:1rem; top:50%; transform:translateY(-50%); color:var(--text-muted);"></i>
+                    </div>
+                </div>
+                
+                <!-- Price range filter -->
+                <div class="sidebar-filter-section">
+                    <h4>Daily Price Limit</h4>
+                    <input type="range" id="price-range" min="80" max="500" value="500" step="10" style="width:100%; accent-color:var(--accent-primary);">
+                    <div class="price-range-inputs">
+                        <span>Min: $80</span>
+                        <strong id="price-limit-display" style="color:var(--accent-primary);">$500</strong>
+                    </div>
+                </div>
+                
+                <!-- Category Filter -->
+                <div class="sidebar-filter-section">
+                    <h4>Category</h4>
+                    <div class="checkbox-group">
+                        <label class="checkbox-label">
+                            <input type="checkbox" class="category-check" value="SUV"> SUV
+                        </label>
+                        <label class="checkbox-label">
+                            <input type="checkbox" class="category-check" value="Sedan"> Sedan
+                        </label>
+                        <label class="checkbox-label">
+                            <input type="checkbox" class="category-check" value="Hatchback"> Hatchback
+                        </label>
+                        <label class="checkbox-label">
+                            <input type="checkbox" class="category-check" value="Luxury"> Luxury
+                        </label>
+                        <label class="checkbox-label">
+                            <input type="checkbox" class="category-check" value="Sports"> Sports
+                        </label>
+                        <label class="checkbox-label">
+                            <input type="checkbox" class="category-check" value="Electric"> Electric
+                        </label>
+                    </div>
+                </div>
+                
+                <!-- Fuel Type Filter -->
+                <div class="sidebar-filter-section">
+                    <h4>Fuel Type</h4>
+                    <div class="checkbox-group">
+                        <label class="checkbox-label">
+                            <input type="checkbox" class="fuel-check" value="Petrol"> Petrol
+                        </label>
+                        <label class="checkbox-label">
+                            <input type="checkbox" class="fuel-check" value="Diesel"> Diesel
+                        </label>
+                        <label class="checkbox-label">
+                            <input type="checkbox" class="fuel-check" value="Electric"> Electric
+                        </label>
+                        <label class="checkbox-label">
+                            <input type="checkbox" class="fuel-check" value="Hybrid"> Hybrid
+                        </label>
+                    </div>
+                </div>
+                
+                <!-- Transmission Filter -->
+                <div class="sidebar-filter-section">
+                    <h4>Transmission</h4>
+                    <div class="checkbox-group">
+                        <label class="checkbox-label">
+                            <input type="checkbox" class="trans-check" value="Automatic"> Automatic
+                        </label>
+                        <label class="checkbox-label">
+                            <input type="checkbox" class="trans-check" value="Manual"> Manual
+                        </label>
+                    </div>
+                </div>
+
+                <!-- Seating Capacity Filter -->
+                <div class="sidebar-filter-section">
+                    <h4>Min Seats</h4>
+                    <select id="seats-filter" class="form-control">
+                        <option value="">Any Capacity</option>
+                        <option value="4">4+ Seats</option>
+                        <option value="5">5+ Seats</option>
+                        <option value="7">7 Seats</option>
+                    </select>
+                </div>
+
+                <!-- Ratings Filter -->
+                <div class="sidebar-filter-section">
+                    <h4>Min Rating</h4>
+                    <select id="rating-filter" class="form-control">
+                        <option value="">Any Rating</option>
+                        <option value="4.5">4.5 ★ & above</option>
+                        <option value="4.8">4.8 ★ & above</option>
+                    </select>
+                </div>
+
+                <!-- Availability filter -->
+                <div class="sidebar-filter-section">
+                    <label class="checkbox-label" style="font-weight: 600; color: var(--text-primary);">
+                        <input type="checkbox" id="avail-filter"> Show Available Only
+                    </label>
+                </div>
+            </aside>
+            
+            <!-- Dynamic Fleet Listing Grid -->
+            <section style="display:flex; flex-direction:column; gap:2rem;">
+                <div class="cars-filter-bar glass-panel animate-on-scroll animate-fade-in" style="padding:1rem 1.5rem;">
+                    <div>
+                        <span style="font-weight:600; color:var(--text-muted);">DriveNest Fleets</span>
+                    </div>
+                </div>
+                
+                <div id="cars-listing-grid" class="grid grid-3">
+                    <!-- Cards injected dynamically by script.js -->
+                </div>
+            </section>
+            
+        </div>
+    </main>
+
+    <!-- Footer Section -->
+    <footer class="footer">
+        <div class="container footer-grid">
+            <div class="footer-col">
+                <a href="../index.html" class="logo" style="margin-bottom: 1.5rem;">
+                    <i class="fa-solid fa-car-rear"></i>
+                    <div class="logo-text">Drive<span>Nest</span></div>
+                </a>
+                <p>DriveNest is a premium global car rental provider offering flexible luxury fleets, digital support, and custom holiday deals.</p>
+                <div class="footer-socials">
+                    <a href="#" class="social-icon" aria-label="Facebook"><i class="fa-brands fa-facebook-f"></i></a>
+                    <a href="#" class="social-icon" aria-label="Twitter"><i class="fa-brands fa-twitter"></i></a>
+                    <a href="#" class="social-icon" aria-label="Instagram"><i class="fa-brands fa-instagram"></i></a>
+                    <a href="#" class="social-icon" aria-label="LinkedIn"><i class="fa-brands fa-linkedin-in"></i></a>
+                </div>
+            </div>
+            
+            <div class="footer-col">
+                <h4>Quick Links</h4>
+                <ul class="footer-links">
+                    <li><a href="../index.html">Home</a></li>
+                    <li><a href="cars.html">Browse Cars</a></li>
+                    <li><a href="offers.html">Special Offers</a></li>
+                    <li><a href="about.html">About Company</a></li>
+                    <li><a href="faq.html">Help & FAQ</a></li>
+                    <li><a href="contact.html">Contact Us</a></li>
+                </ul>
+            </div>
+            
+            <div class="footer-col">
+                <h4>Popular Cars</h4>
+                <ul class="footer-links">
+                    <li><a href="cars.html">Porsche 911 Carrera</a></li>
+                    <li><a href="cars.html">Mercedes-Benz S-Class</a></li>
+                    <li><a href="cars.html">Tesla Model Y</a></li>
+                    <li><a href="cars.html">Range Rover Sport</a></li>
+                    <li><a href="cars.html">Volkswagen Golf R</a></li>
+                </ul>
+            </div>
+            
+            <div class="footer-col">
+                <h4>Subscribe Newsletter</h4>
+                <p>Get exclusive weekend discounts and special holiday coupon alerts direct to your inbox.</p>
+                <div class="footer-newsletter">
+                    <form onsubmit="event.preventDefault(); showToast('Newsletter subscription successful!', 'success'); this.reset();">
+                        <input type="email" class="form-control" placeholder="Your Email" required>
+                        <button type="submit" class="btn btn-primary" aria-label="Subscribe"><i class="fa-solid fa-paper-plane"></i></button>
+                    </form>
+                </div>
+            </div>
+        </div>
+        
+        <div class="container footer-bottom">
+            <p>&copy; 2026 DriveNest Rent-A-Car. All Rights Reserved. Designed for premium journeys.</p>
+            <div style="display:flex; gap:1.5rem;">
+                <a href="#">Privacy Policy</a>
+                <a href="#">Terms of Service</a>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Back To Top Button -->
+    <button class="back-to-top" id="back-to-top-btn" aria-label="Scroll Back To Top">
+        <i class="fa-solid fa-arrow-up"></i>
+    </button>
+
+    <!-- JavaScripts -->
+    <script src="../script.js"></script>
+</body>
+</html>

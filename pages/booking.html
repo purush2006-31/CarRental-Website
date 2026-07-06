@@ -1,0 +1,264 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Reserve your rental car. Select pickup dates, calculate insurance & taxes, apply promo codes, and complete your booking with DriveNest.">
+    <title>DriveNest Reservation | Book Your Car</title>
+    
+    <!-- Stylesheets -->
+    <link rel="stylesheet" href="../style.css">
+    
+    <!-- Icons & Fonts -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body id="booking-page">
+
+    <!-- Preloader -->
+    <div id="preloader">
+        <div class="spinner"></div>
+    </div>
+
+    <!-- Sticky Navigation Bar -->
+    <nav class="navbar">
+        <div class="container nav-container">
+            <a href="../index.html" class="logo">
+                <i class="fa-solid fa-car-rear"></i>
+                <div class="logo-text">Drive<span>Nest</span></div>
+            </a>
+            
+            <div class="nav-menu">
+                <a href="../index.html" class="nav-link">Home</a>
+                <a href="cars.html" class="nav-link">Cars</a>
+                <a href="offers.html" class="nav-link">Offers</a>
+                <a href="about.html" class="nav-link">About</a>
+                <a href="faq.html" class="nav-link">FAQ</a>
+                <a href="contact.html" class="nav-link">Contact</a>
+            </div>
+            
+            <div class="nav-actions">
+                <button class="theme-toggle" id="theme-toggle-btn" aria-label="Toggle Dark/Light Mode">
+                    <i class="fa-solid fa-moon"></i>
+                    <i class="fa-solid fa-sun"></i>
+                </button>
+                <a href="cars.html" class="btn btn-primary btn-sm">Rent Now</a>
+                <button class="hamburger" aria-label="Open Navigation Menu">
+                    <i class="fa-solid fa-bars"></i>
+                </button>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Page Content -->
+    <main class="container section-padding" style="padding-top: 120px;">
+        <div class="section-header" style="margin-bottom: 2rem;">
+            <h2>Secure Booking Checkout</h2>
+            <p>Review the daily rate, configure dates, choose optional add-ons, and submit your booking details.</p>
+        </div>
+
+        <div class="booking-layout">
+            
+            <!-- Reservation Form -->
+            <section class="booking-form-section glass-panel animate-on-scroll animate-fade-in">
+                <h3>Reservation Details</h3>
+                <form id="booking-form">
+                    <div class="booking-form-grid">
+                        <div class="form-group">
+                            <label for="cust-name">Full Name *</label>
+                            <input type="text" id="cust-name" class="form-control" placeholder="e.g. John Doe" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="cust-email">Email Address *</label>
+                            <input type="email" id="cust-email" class="form-control" placeholder="e.g. john@example.com" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="cust-phone">Phone Number *</label>
+                            <input type="tel" id="cust-phone" class="form-control" placeholder="e.g. +1 555-0199" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="booking-car-select">Select Vehicle *</label>
+                            <select id="booking-car-select" class="form-control" required>
+                                <!-- Injected dynamically via script.js -->
+                            </select>
+                        </div>
+                        <div class="form-group">
+                            <label for="pickup-loc">Pickup Location *</label>
+                            <select id="pickup-loc" class="form-control" required>
+                                <option value="Downtown Headquarters">Downtown Headquarters</option>
+                                <option value="Metropolis International Airport Terminal 1">Metropolis Airport (T1 Zone B)</option>
+                                <option value="Financial District Hub">Financial District Hub</option>
+                            </select>
+                        </div>
+                        <div class="form-group">
+                            <label for="return-loc">Return Location *</label>
+                            <select id="return-loc" class="form-control" required>
+                                <option value="Downtown Headquarters">Downtown Headquarters</option>
+                                <option value="Metropolis International Airport Terminal 1">Metropolis Airport (T1 Zone B)</option>
+                                <option value="Financial District Hub">Financial District Hub</option>
+                            </select>
+                        </div>
+                        <div class="form-group">
+                            <label for="pickup-date">Pickup Date *</label>
+                            <input type="date" id="pickup-date" class="form-control" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="pickup-time">Pickup Time *</label>
+                            <input type="time" id="pickup-time" class="form-control" value="10:00" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="return-date">Return Date *</label>
+                            <input type="date" id="return-date" class="form-control" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="return-time">Return Time *</label>
+                            <input type="time" id="return-time" class="form-control" value="10:00" required>
+                        </div>
+                        
+                        <div class="full-width">
+                            <h4 style="margin-top: 1rem; margin-bottom: 0.5rem;">Optional Rental Add-ons</h4>
+                            <div class="checkbox-group">
+                                <label class="checkbox-label">
+                                    <input type="checkbox" id="req-insurance" class="request-addon" value="25"> Full Premium Insurance Cover (+$25/day)
+                                </label>
+                                <label class="checkbox-label">
+                                    <input type="checkbox" id="req-gps" class="request-addon" value="10"> GPS Navigation System (+$10/day)
+                                </label>
+                                <label class="checkbox-label">
+                                    <input type="checkbox" id="req-child" class="request-addon" value="8"> Child Safety Seat (+$8/day)
+                                </label>
+                            </div>
+                        </div>
+
+                        <div class="form-group full-width" style="margin-top: 0.5rem;">
+                            <label for="additional-notes">Special Requests / Notes</label>
+                            <textarea id="additional-notes" class="form-control" rows="3" placeholder="Flight details, winter tyres, delivery directions..."></textarea>
+                        </div>
+                    </div>
+                    
+                    <button type="submit" class="btn btn-primary" style="margin-top: 2rem; width: 100%; font-size: 1.1rem;"><i class="fa-solid fa-credit-card"></i> Confirm Booking</button>
+                </form>
+            </section>
+            
+            <!-- Summary Calculator Side Panel -->
+            <section class="calc-summary-panel glass-panel animate-on-scroll animate-fade-in">
+                <h3>Pricing Calculator</h3>
+                
+                <!-- Active Car Panel -->
+                <div id="selected-car-card">
+                    <!-- Injected dynamically via script.js -->
+                </div>
+                
+                <div class="calc-itemized-bill">
+                    <div class="calc-bill-row">
+                        <span>Daily Rate:</span>
+                        <strong id="bill-rate">$0</strong>
+                    </div>
+                    <div class="calc-bill-row">
+                        <span>Rental Duration:</span>
+                        <strong><span id="bill-days">0</span> Days</strong>
+                    </div>
+                    <div class="calc-bill-row">
+                        <span>Base Rental Cost:</span>
+                        <strong id="bill-subtotal">$0</strong>
+                    </div>
+                    <div class="calc-bill-row">
+                        <span>Addons / Coverages:</span>
+                        <strong id="bill-insurance">$0</strong>
+                    </div>
+                    <div class="calc-bill-row" id="bill-discount-row" style="color: var(--status-available); display:none;">
+                        <span>Applied Discount:</span>
+                        <strong id="bill-discount">-$0</strong>
+                    </div>
+                    <div class="calc-bill-row">
+                        <span>Taxes & Fees (10%):</span>
+                        <strong id="bill-tax">$0</strong>
+                    </div>
+                    <div class="calc-bill-row total-row">
+                        <span>Total Price:</span>
+                        <strong id="bill-total">$0</strong>
+                    </div>
+                </div>
+                
+                <div class="calc-promo-group">
+                    <input type="text" id="promo-code" class="form-control" placeholder="Enter Promo Code" style="text-transform: uppercase;">
+                    <button type="button" id="apply-promo-btn" class="btn btn-secondary btn-sm">Apply</button>
+                </div>
+                
+                <div style="font-size:0.8rem; color:var(--text-muted); text-align:center;">
+                    <i class="fa-solid fa-lock"></i> SSL Encrypted & Secured Checkout. Free Cancellation up to 24 hours.
+                </div>
+            </section>
+
+        </div>
+    </main>
+
+    <!-- Footer Section -->
+    <footer class="footer">
+        <div class="container footer-grid">
+            <div class="footer-col">
+                <a href="../index.html" class="logo" style="margin-bottom: 1.5rem;">
+                    <i class="fa-solid fa-car-rear"></i>
+                    <div class="logo-text">Drive<span>Nest</span></div>
+                </a>
+                <p>DriveNest is a premium global car rental provider offering flexible luxury fleets, digital support, and custom holiday deals.</p>
+                <div class="footer-socials">
+                    <a href="#" class="social-icon" aria-label="Facebook"><i class="fa-brands fa-facebook-f"></i></a>
+                    <a href="#" class="social-icon" aria-label="Twitter"><i class="fa-brands fa-twitter"></i></a>
+                    <a href="#" class="social-icon" aria-label="Instagram"><i class="fa-brands fa-instagram"></i></a>
+                    <a href="#" class="social-icon" aria-label="LinkedIn"><i class="fa-brands fa-linkedin-in"></i></a>
+                </div>
+            </div>
+            
+            <div class="footer-col">
+                <h4>Quick Links</h4>
+                <ul class="footer-links">
+                    <li><a href="../index.html">Home</a></li>
+                    <li><a href="cars.html">Browse Cars</a></li>
+                    <li><a href="offers.html">Special Offers</a></li>
+                    <li><a href="about.html">About Company</a></li>
+                    <li><a href="faq.html">Help & FAQ</a></li>
+                    <li><a href="contact.html">Contact Us</a></li>
+                </ul>
+            </div>
+            
+            <div class="footer-col">
+                <h4>Popular Cars</h4>
+                <ul class="footer-links">
+                    <li><a href="cars.html">Porsche 911 Carrera</a></li>
+                    <li><a href="cars.html">Mercedes-Benz S-Class</a></li>
+                    <li><a href="cars.html">Tesla Model Y</a></li>
+                    <li><a href="cars.html">Range Rover Sport</a></li>
+                    <li><a href="cars.html">Volkswagen Golf R</a></li>
+                </ul>
+            </div>
+            
+            <div class="footer-col">
+                <h4>Subscribe Newsletter</h4>
+                <p>Get exclusive weekend discounts and special holiday coupon alerts direct to your inbox.</p>
+                <div class="footer-newsletter">
+                    <form onsubmit="event.preventDefault(); showToast('Newsletter subscription successful!', 'success'); this.reset();">
+                        <input type="email" class="form-control" placeholder="Your Email" required>
+                        <button type="submit" class="btn btn-primary" aria-label="Subscribe"><i class="fa-solid fa-paper-plane"></i></button>
+                    </form>
+                </div>
+            </div>
+        </div>
+        
+        <div class="container footer-bottom">
+            <p>&copy; 2026 DriveNest Rent-A-Car. All Rights Reserved. Designed for premium journeys.</p>
+            <div style="display:flex; gap:1.5rem;">
+                <a href="#">Privacy Policy</a>
+                <a href="#">Terms of Service</a>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Back To Top Button -->
+    <button class="back-to-top" id="back-to-top-btn" aria-label="Scroll Back To Top">
+        <i class="fa-solid fa-arrow-up"></i>
+    </button>
+
+    <!-- JavaScripts -->
+    <script src="../script.js"></script>
+</body>
+</html>

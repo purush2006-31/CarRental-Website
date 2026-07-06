@@ -1,0 +1,402 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="DriveNest - Premium Car Rental Service. Rent modern SUVs, sedans, sports, and electric cars. Seamless booking, transparent pricing, 24/7 support.">
+    <title>DriveNest | Premium Car Rental & Luxury Fleets</title>
+    
+    <!-- Stylesheets -->
+    <link rel="stylesheet" href="style.css">
+    
+    <!-- Icons & Fonts -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body id="home-page">
+
+    <!-- Preloader -->
+    <div id="preloader">
+        <div class="spinner"></div>
+    </div>
+
+    <!-- Sticky Navigation Bar -->
+    <nav class="navbar">
+        <div class="container nav-container">
+            <a href="index.html" class="logo">
+                <i class="fa-solid fa-car-rear"></i>
+                <div class="logo-text">Drive<span>Nest</span></div>
+            </a>
+            
+            <div class="nav-menu">
+                <a href="index.html" class="nav-link active">Home</a>
+                <a href="pages/cars.html" class="nav-link">Cars</a>
+                <a href="pages/offers.html" class="nav-link">Offers</a>
+                <a href="pages/about.html" class="nav-link">About</a>
+                <a href="pages/faq.html" class="nav-link">FAQ</a>
+                <a href="pages/contact.html" class="nav-link">Contact</a>
+            </div>
+            
+            <div class="nav-actions">
+                <button class="theme-toggle" id="theme-toggle-btn" aria-label="Toggle Dark/Light Mode">
+                    <i class="fa-solid fa-moon"></i>
+                    <i class="fa-solid fa-sun"></i>
+                </button>
+                <a href="pages/cars.html" class="btn btn-primary btn-sm">Rent Now</a>
+                <button class="hamburger" aria-label="Open Navigation Menu">
+                    <i class="fa-solid fa-bars"></i>
+                </button>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="hero">
+        <div class="hero-bg-media" style="background-image: url('assets/images/banners/hero_bg.png');"></div>
+        <div class="hero-overlay"></div>
+        <div class="container hero-content">
+            <div class="hero-text animate-on-scroll animate-fade-in">
+                <h1>Unleash the Ultimate <span>Driving Experience</span></h1>
+                <p>DriveNest offers luxury fleets, modern SUVs, sports cars, and premium electric vehicles at unmatched daily rates. Book your ride in minutes and hit the road with confidence.</p>
+                <div class="hero-cta">
+                    <a href="pages/cars.html" class="btn btn-primary"><i class="fa-solid fa-compass"></i> Explore Cars</a>
+                    <a href="pages/booking.html" class="btn btn-secondary"><i class="fa-solid fa-calendar-days"></i> Book Now</a>
+                </div>
+            </div>
+            
+            <!-- Quick Search Widget -->
+            <div class="search-widget glass-panel animate-on-scroll animate-zoom-in">
+                <h3>Find Your Ride</h3>
+                <form id="hero-search-form">
+                    <div class="form-group">
+                        <label for="hero-brand">Car Name / Brand</label>
+                        <input type="text" id="hero-brand" class="form-control" placeholder="e.g. Porsche, Tesla">
+                    </div>
+                    <div class="form-group">
+                        <label for="hero-category">Category</label>
+                        <select id="hero-category" class="form-control">
+                            <option value="">All Categories</option>
+                            <option value="SUV">SUV</option>
+                            <option value="Sedan">Sedan</option>
+                            <option value="Hatchback">Hatchback</option>
+                            <option value="Luxury">Luxury</option>
+                            <option value="Sports">Sports</option>
+                            <option value="Electric">Electric</option>
+                        </select>
+                    </div>
+                    <div class="form-group">
+                        <label for="hero-price">Max Price (Per Day)</label>
+                        <select id="hero-price" class="form-control">
+                            <option value="500">Up to $500/day</option>
+                            <option value="300">Up to $300/day</option>
+                            <option value="200">Up to $200/day</option>
+                            <option value="100">Up to $100/day</option>
+                        </select>
+                    </div>
+                    <button type="submit" class="btn btn-primary" style="margin-top: 0.5rem;"><i class="fa-solid fa-magnifying-glass"></i> Search Fleet</button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- Why Choose Us Section -->
+    <section class="section-padding" style="background-color: var(--bg-secondary);">
+        <div class="container">
+            <div class="section-header animate-on-scroll animate-slide-up">
+                <h2>Why Choose DriveNest</h2>
+                <p>We pride ourselves on offering first-class rental services with fully transparent pricing and luxury vehicle support.</p>
+            </div>
+            
+            <div class="grid features-grid">
+                <div class="feature-card glass-panel glass-panel-hover animate-on-scroll animate-slide-up">
+                    <div class="feature-icon"><i class="fa-solid fa-tags"></i></div>
+                    <h3>Affordable Prices</h3>
+                    <p>No hidden charges, insurance, and taxes are itemized dynamically. Enjoy the best premium rates.</p>
+                </div>
+                <div class="feature-card glass-panel glass-panel-hover animate-on-scroll animate-slide-up">
+                    <div class="feature-icon"><i class="fa-solid fa-headset"></i></div>
+                    <h3>24/7 Customer Support</h3>
+                    <p>Our experts are always available to help with rentals, pickup coordinates, and breakdowns.</p>
+                </div>
+                <div class="feature-card glass-panel glass-panel-hover animate-on-scroll animate-slide-up">
+                    <div class="feature-icon"><i class="fa-solid fa-circle-check"></i></div>
+                    <h3>Easy Booking</h3>
+                    <p>Select your fleet, dates, pick locations and checkout. Safe, instant confirmation drafts.</p>
+                </div>
+                <div class="feature-card glass-panel glass-panel-hover animate-on-scroll animate-slide-up">
+                    <div class="feature-icon"><i class="fa-solid fa-shield-halved"></i></div>
+                    <h3>Fully Insured Fleet</h3>
+                    <p>All cars include primary damage cover, liability packages, and free cancellation assistance.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Featured Cars -->
+    <section class="section-padding">
+        <div class="container">
+            <div class="section-header animate-on-scroll animate-slide-up">
+                <h2>Featured Rental Vehicles</h2>
+                <p>Browse our handpicked premium selection of sports, electric, and luxury vehicles available today.</p>
+            </div>
+            
+            <!-- Cards Grid (Populated dynamically via script.js) -->
+            <div id="featured-cars-grid" class="grid grid-3"></div>
+            
+            <div class="text-center" style="margin-top: 3.5rem;">
+                <a href="pages/cars.html" class="btn btn-outline">View All Vehicles <i class="fa-solid fa-arrow-right"></i></a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Special Promotional Banner -->
+    <section class="section-padding" style="background: linear-gradient(135deg, rgba(14,165,233,0.1), rgba(245,158,11,0.1));">
+        <div class="container" style="display:flex; justify-content:space-between; align-items:center; flex-wrap:wrap; gap:2rem;">
+            <div class="animate-on-scroll animate-fade-in" style="max-width: 600px;">
+                <span style="font-weight: 700; color: var(--accent-secondary); text-transform: uppercase;">Promotional Offer</span>
+                <h2 style="font-size: 2.25rem; margin-top: 0.5rem; margin-bottom: 1rem;">Claim 15% Off Your Next Trip!</h2>
+                <p style="color:var(--text-secondary); margin-bottom: 1.5rem;">Use code <strong style="color:var(--accent-primary);">WEEKEND10</strong> or check our student and corporate discounts. Valid for bookings longer than 3 days.</p>
+                <a href="pages/offers.html" class="btn btn-primary">Browse Offers</a>
+            </div>
+            <div class="animate-on-scroll animate-zoom-in">
+                <img src="assets/images/cars/electric_car.png" alt="Promo car" style="max-width: 380px; width: 100%; border-radius: 12px;">
+            </div>
+        </div>
+    </section>
+
+    <!-- Customer Reviews / Testimonials -->
+    <section class="section-padding">
+        <div class="container">
+            <div class="section-header animate-on-scroll animate-slide-up">
+                <h2>What Our Customers Say</h2>
+                <p>Over 10,000 happy drivers trust DriveNest for their holidays and business journeys.</p>
+            </div>
+            
+            <div class="reviews-container">
+                <div class="review-card glass-panel animate-on-scroll animate-slide-up">
+                    <div class="review-stars">
+                        <i class="fa-solid fa-star"></i>
+                        <i class="fa-solid fa-star"></i>
+                        <i class="fa-solid fa-star"></i>
+                        <i class="fa-solid fa-star"></i>
+                        <i class="fa-solid fa-star"></i>
+                    </div>
+                    <p class="review-content">"The Porsche 911 was in pristine condition, and pickup at the airport took less than 5 minutes. The pricing is completely transparent!"</p>
+                    <div class="reviewer-profile">
+                        <div class="reviewer-info">
+                            <h4>Sarah Jenkins</h4>
+                            <span>Rented Porsche 911 | July 2026</span>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="review-card glass-panel animate-on-scroll animate-slide-up">
+                    <div class="review-stars">
+                        <i class="fa-solid fa-star"></i>
+                        <i class="fa-solid fa-star"></i>
+                        <i class="fa-solid fa-star"></i>
+                        <i class="fa-solid fa-star"></i>
+                        <i class="fa-solid fa-star"></i>
+                    </div>
+                    <p class="review-content">"I rented the Tesla Model Y for a 10-day business trip. The pricing details page saved my team a lot of paperwork. Excellent customer support!"</p>
+                    <div class="reviewer-profile">
+                        <div class="reviewer-info">
+                            <h4>David K.</h4>
+                            <span>Rented Tesla Model Y | June 2026</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="review-card glass-panel animate-on-scroll animate-slide-up">
+                    <div class="review-stars">
+                        <i class="fa-solid fa-star"></i>
+                        <i class="fa-solid fa-star"></i>
+                        <i class="fa-solid fa-star"></i>
+                        <i class="fa-solid fa-star"></i>
+                        <i class="fa-solid fa-star-half-stroke"></i>
+                    </div>
+                    <p class="review-content">"DriveNest is my go-to choice for weekend road trips. The favorites dashboard and compare feature make choosing the right SUV super easy."</p>
+                    <div class="reviewer-profile">
+                        <div class="reviewer-info">
+                            <h4>Michael Reynolds</h4>
+                            <span>Rented Range Rover | May 2026</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Branch Locations -->
+    <section class="section-padding" style="background-color: var(--bg-secondary);">
+        <div class="container">
+            <div class="section-header animate-on-scroll animate-slide-up">
+                <h2>Our Branch Locations</h2>
+                <p>We are situated in key metropolitan hubs, airport terminals, and financial centers.</p>
+            </div>
+            
+            <div class="grid branches-grid">
+                <div class="branches-list animate-on-scroll animate-slide-up">
+                    <div class="branch-card glass-panel active">
+                        <h4>Downtown Headquarters</h4>
+                        <p><i class="fa-solid fa-location-dot"></i> 742 Premium Boulevard, Suite 100, Metropolis</p>
+                        <p><i class="fa-solid fa-phone"></i> +1 (555) 234-5678</p>
+                        <p><i class="fa-solid fa-clock"></i> Mon - Sun: 08:00 AM - 10:00 PM</p>
+                    </div>
+                    <div class="branch-card glass-panel">
+                        <h4>Metropolis International Airport</h4>
+                        <p><i class="fa-solid fa-location-dot"></i> Terminal 1 Arrivals Hall, Zone B</p>
+                        <p><i class="fa-solid fa-phone"></i> +1 (555) 234-5679</p>
+                        <p><i class="fa-solid fa-clock"></i> 24/7 Operations</p>
+                    </div>
+                    <div class="branch-card glass-panel">
+                        <h4>Financial District Hub</h4>
+                        <p><i class="fa-solid fa-location-dot"></i> 89 Corporate Plaza Road, Metropolis</p>
+                        <p><i class="fa-solid fa-phone"></i> +1 (555) 234-5680</p>
+                        <p><i class="fa-solid fa-clock"></i> Mon - Fri: 07:00 AM - 08:00 PM</p>
+                    </div>
+                </div>
+                
+                <!-- Mock Map -->
+                <div class="branch-map animate-on-scroll animate-zoom-in">
+                    <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d193595.2528082184!2d-74.11976397305963!3d40.69767006346618!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x89c24fa5d33f083b%3A0xc80b8f06e177fe62!2sNew%20York%2C%20NY%2C%20USA!5e0!3m2!1sen!2sin!4v1689260759325!5m2!1sen!2sin" allowfullscreen="" loading="lazy"></iframe>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- FAQ Accordion -->
+    <section class="section-padding">
+        <div class="container">
+            <div class="section-header animate-on-scroll animate-slide-up">
+                <h2>Frequently Asked Questions</h2>
+                <p>Have some doubts? Check out our quick answers below or contact our billing desk.</p>
+            </div>
+            
+            <div class="faq-accordion animate-on-scroll animate-slide-up">
+                <div class="faq-item glass-panel">
+                    <button class="faq-trigger">
+                        <span>How do I rent a car with DriveNest?</span>
+                        <i class="fa-solid fa-chevron-down"></i>
+                    </button>
+                    <div class="faq-content">
+                        <p>Simply navigate to our Cars list, browse our fleet, select your favorite model, click "Book Now" to go to the booking form. Fill in details and dates, review the dynamic price summary, and confirm. You will receive an instant validation invoice code.</p>
+                    </div>
+                </div>
+                
+                <div class="faq-item glass-panel">
+                    <button class="faq-trigger">
+                        <span>What documents are required for pickup?</span>
+                        <i class="fa-solid fa-chevron-down"></i>
+                    </button>
+                    <div class="faq-content">
+                        <p>You must present a valid driver's license (held for at least 1 year), a passport or national identification, and the credit/debit card used for verification under the primary driver name.</p>
+                    </div>
+                </div>
+                
+                <div class="faq-item glass-panel">
+                    <button class="faq-trigger">
+                        <span>Can I cancel or modify my booking?</span>
+                        <i class="fa-solid fa-chevron-down"></i>
+                    </button>
+                    <div class="faq-content">
+                        <p>Yes, DriveNest provides free cancellations up to 24 hours prior to your scheduled pickup time. Modifications can be requested online or via our 24/7 hotline.</p>
+                    </div>
+                </div>
+
+                <div class="faq-item glass-panel">
+                    <button class="faq-trigger">
+                        <span>Is fuel included in the daily rental rate?</span>
+                        <i class="fa-solid fa-chevron-down"></i>
+                    </button>
+                    <div class="faq-content">
+                        <p>No, fuel is not included. Cars are provided with a full tank of fuel and should be returned with a full tank to avoid refueling surcharge fees. Electric vehicles are delivered with at least 80% charge.</p>
+                    </div>
+                </div>
+
+                <div class="faq-item glass-panel">
+                    <button class="faq-trigger">
+                        <span>What payment methods are accepted?</span>
+                        <i class="fa-solid fa-chevron-down"></i>
+                    </button>
+                    <div class="faq-content">
+                        <p>We accept all major credit cards (Visa, MasterCard, American Express), Google Pay, Apple Pay, and secure bank drafts. Cash deposits are not accepted for premium vehicles.</p>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="text-center" style="margin-top: 3rem;">
+                <a href="pages/faq.html" class="btn btn-secondary">Go to FAQ Center <i class="fa-solid fa-circle-question"></i></a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer Section -->
+    <footer class="footer">
+        <div class="container footer-grid">
+            <div class="footer-col">
+                <a href="index.html" class="logo" style="margin-bottom: 1.5rem;">
+                    <i class="fa-solid fa-car-rear"></i>
+                    <div class="logo-text">Drive<span>Nest</span></div>
+                </a>
+                <p>DriveNest is a premium global car rental provider offering flexible luxury fleets, digital support, and custom holiday deals.</p>
+                <div class="footer-socials">
+                    <a href="#" class="social-icon" aria-label="Facebook"><i class="fa-brands fa-facebook-f"></i></a>
+                    <a href="#" class="social-icon" aria-label="Twitter"><i class="fa-brands fa-twitter"></i></a>
+                    <a href="#" class="social-icon" aria-label="Instagram"><i class="fa-brands fa-instagram"></i></a>
+                    <a href="#" class="social-icon" aria-label="LinkedIn"><i class="fa-brands fa-linkedin-in"></i></a>
+                </div>
+            </div>
+            
+            <div class="footer-col">
+                <h4>Quick Links</h4>
+                <ul class="footer-links">
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="pages/cars.html">Browse Cars</a></li>
+                    <li><a href="pages/offers.html">Special Offers</a></li>
+                    <li><a href="pages/about.html">About Company</a></li>
+                    <li><a href="pages/faq.html">Help & FAQ</a></li>
+                    <li><a href="pages/contact.html">Contact Us</a></li>
+                </ul>
+            </div>
+            
+            <div class="footer-col">
+                <h4>Popular Cars</h4>
+                <ul class="footer-links">
+                    <li><a href="pages/cars.html">Porsche 911 Carrera</a></li>
+                    <li><a href="pages/cars.html">Mercedes-Benz S-Class</a></li>
+                    <li><a href="pages/cars.html">Tesla Model Y</a></li>
+                    <li><a href="pages/cars.html">Range Rover Sport</a></li>
+                    <li><a href="pages/cars.html">Volkswagen Golf R</a></li>
+                </ul>
+            </div>
+            
+            <div class="footer-col">
+                <h4>Subscribe Newsletter</h4>
+                <p>Get exclusive weekend discounts and special holiday coupon alerts direct to your inbox.</p>
+                <div class="footer-newsletter">
+                    <form onsubmit="event.preventDefault(); showToast('Newsletter subscription successful!', 'success'); this.reset();">
+                        <input type="email" class="form-control" placeholder="Your Email" required>
+                        <button type="submit" class="btn btn-primary" aria-label="Subscribe"><i class="fa-solid fa-paper-plane"></i></button>
+                    </form>
+                </div>
+            </div>
+        </div>
+        
+        <div class="container footer-bottom">
+            <p>&copy; 2026 DriveNest Rent-A-Car. All Rights Reserved. Designed for premium journeys.</p>
+            <div style="display:flex; gap:1.5rem;">
+                <a href="#">Privacy Policy</a>
+                <a href="#">Terms of Service</a>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Back To Top Button -->
+    <button class="back-to-top" id="back-to-top-btn" aria-label="Scroll Back To Top">
+        <i class="fa-solid fa-arrow-up"></i>
+    </button>
+
+    <!-- JavaScripts -->
+    <script src="script.js"></script>
+</body>
+</html>
